@@ -1,0 +1,6 @@
+{
+  "name": "Frontier Ledger",
+  "description": "Editorial AI intelligence hub for live AI news, provider certifications, and partner build ideas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

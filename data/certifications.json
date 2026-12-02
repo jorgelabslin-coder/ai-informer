@@ -1,0 +1,224 @@
+{
+  "certifications": [
+    {
+      "id": "gc-ai-001",
+      "examCode": "CLOUD-AI-01",
+      "title": "Google Cloud AI Fundamentals",
+      "provider": "Google Cloud",
+      "level": "Foundational",
+      "durationMinutes": 120,
+      "feeUsd": 0,
+      "recentNews": "Now includes new modules on Generative AI and Vertex AI.",
+      "summary": "A foundational course covering the basics of AI, machine learning, and how to use Google Cloud's AI tools.",
+      "officialUrl": "https://cloud.google.com/learn/training/free",
+      "lastUpdated": "2024-01-15",
+      "prepNote": "Focus on understanding the differences between supervised and unsupervised learning.",
+      "domains": [
+        {
+          "name": "Machine Learning Basics",
+          "weight": "40%"
+        },
+        {
+          "name": "Google Cloud AI Tools",
+          "weight": "40%"
+        },
+        {
+          "name": "Generative AI",
+          "weight": "20%"
+        }
+      ]
+    },
+    {
+      "id": "ms-ai-002",
+      "examCode": "MS-900-AI",
+      "title": "Microsoft 900: AI Fundamentals",
+      "provider": "Microsoft",
+      "level": "Foundational",
+      "durationMinutes": 90,
+      "feeUsd": 0,
+      "recentNews": "Updated to include latest Azure OpenAI Service information.",
+      "summary": "Covers the fundamentals of AI and ML concepts, including machine learning, deep learning, and computer vision.",
+      "officialUrl": "https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-fundamentals",
+      "lastUpdated": "2024-02-01",
+      "prepNote": "Great for non-technical roles to understand AI capabilities.",
+      "domains": [
+        {
+          "name": "AI Concepts",
+          "weight": "30%"
+        },
+        {
+          "name": "Machine Learning",
+          "weight": "30%"
+        },
+        {
+          "name": "Responsible AI",
+          "weight": "40%"
+        }
+      ]
+    },
+    {
+      "id": "gc-genai-01",
+      "examCode": "GC-GEN-01",
+      "title": "Introduction to Generative AI Learning Path",
+      "provider": "Google Cloud",
+      "level": "Foundational",
+      "durationMinutes": 180,
+      "feeUsd": 0,
+      "recentNews": "Updated with new modules on Vertex AI.",
+      "summary": "A comprehensive path covering the foundations of Generative AI on Google Cloud.",
+      "officialUrl": "https://www.cloudskillsboost.google/paths/104",
+      "lastUpdated": "2026-12-01",
+      "prepNote": "Focus on the fundamentals of LLMs.",
+      "domains": [
+        {
+          "name": "Generative AI Fundamentals",
+          "weight": "60%"
+        },
+        {
+          "name": "Responsible AI",
+          "weight": "40%"
+        }
+      ]
+    },
+    {
+      "id": "gc-cloud-02",
+      "examCode": "GC-CLOUD-02",
+      "title": "Google Cloud Computing Foundations",
+      "provider": "Google Cloud",
+      "level": "Foundational",
+      "durationMinutes": 360,
+      "feeUsd": 0,
+      "recentNews": "Updated with new modules on Cloud Security.",
+      "summary": "Core concepts of Google Cloud Platform for non-technical users.",
+      "officialUrl": "https://www.cloudskillsboost.google/paths/112",
+      "lastUpdated": "2026-12-01",
+      "prepNote": "Good for high-level overview of cloud services.",
+      "domains": [
+        {
+          "name": "Cloud Basics",
+          "weight": "50%"
+        },
+        {
+          "name": "Security",
+          "weight": "50%"
+        }
+      ]
+    },
+    {
+      "id": "aws-gen-01",
+      "examCode": "AWS-GEN-01",
+      "title": "AWS Cloud Practitioner Essentials",
+      "provider": "AWS",
+      "level": "Foundational",
+      "durationMinutes": 240,
+      "feeUsd": 0,
+      "recentNews": "Now includes sections on Bedrock and SageMaker.",
+      "summary": "Foundational knowledge for AWS cloud concepts and AI services.",
+      "officialUrl": "https://explore.skillbuilder.aws/",
+      "lastUpdated": "2026-12-01",
+      "prepNote": "General AWS cloud overview is essential.",
+      "domains": [
+        {
+          "name": "Cloud Basics",
+          "weight": "40%"
+        },
+        {
+          "name": "AWS AI Services",
+          "weight": "60%"
+        }
+      ]
+    },
+    {
+      "id": "coursera-ai-01",
+      "examCode": "COUR-GEN-01",
+      "title": "AI For Everyone (DeepLearning.AI)",
+      "provider": "Coursera",
+      "level": "Foundational",
+      "durationMinutes": 360,
+      "feeUsd": 0,
+      "recentNews": "Free audit available for non-credit learners.",
+      "summary": "Non-technical intro to AI, machine learning, and data science.",
+      "officialUrl": "https://www.coursera.org/learn/ai-for-everyone",
+      "lastUpdated": "2026-12-01",
+      "prepNote": "Good for business leaders and managers.",
+      "domains": [
+        {
+          "name": "AI Strategy",
+          "weight": "50%"
+        },
+        {
+          "name": "Machine Learning Basics",
+          "weight": "50%"
+        }
+      ]
+    },
+    {
+      "id": "op-res-01",
+      "examCode": "OP-RES-01",
+      "title": "OpenAI Research & API News",
+      "provider": "OpenAI",
+      "level": "Foundational",
+      "durationMinutes": 0,
+      "feeUsd": 0,
+      "recentNews": "New API updates for GPT-4o and Assistants.",
+      "summary": "Latest research, model updates, and developer tools from OpenAI.",
+      "officialUrl": "https://openai.com/blog",
+      "lastUpdated": "2026-12-01",
+      "prepNote": "Primary source for model capabilities and limitations.",
+      "domains": [
+        {
+          "name": "Model Updates",
+          "weight": "70%"
+        },
+        {
+          "name": "API News",
+          "weight": "30%"
+        }
+      ]
+    },
+    {
+      "id": "ant-res-01",
+      "examCode": "ANT-RES-01",
+      "title": "Anthropic Safety & Research",
+      "provider": "Anthropic",
+      "level": "Foundational",
+      "durationMinutes": 0,
+      "feeUsd": 0,
+      "recentNews": "Claude 3.5 Sonnet updates and safety research.",
+      "summary": "Official news and research from the makers of Claude.",
+      "officialUrl": "https://www.anthropic.com/news",
+      "lastUpdated": "2026-12-01",
+      "prepNote": "Source for safety-focused AI research.",
+      "domains": [
+        {
+          "name": "Safety Research",
+          "weight": "50%"
+        },
+        {
+          "name": "Claude Updates",
+          "weight": "50%"
+        }
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "title": "New Claude 3.5 Update",
+      "content": "Anthropic released new capabilities for Claude 3.5 Sonnet.",
+      "date": "2026-12-01",
+      "source_url": "https://www.anthropic.com/news"
+    },
+    {
+      "title": "NVIDIA NIM for LLMs",
+      "content": "NVIDIA announced NIM to accelerate LLM inference.",
+      "date": "2026-12-01",
+      "source_url": "https://www.nvidia.com/en-us/training-gpu-cloud/"
+    },
+    {
+      "title": "Google Cloud Skills Boost Update",
+      "content": "New paths for Generative AI and Vertex AI are now live.",
+      "date": "2026-12-01",
+      "source_url": "https://www.cloudskillsboost.google/paths"
+    }
+  ]
+}

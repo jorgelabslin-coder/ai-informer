@@ -1,0 +1,35 @@
+# GitHub Action for Daily Scraper Update
+name: Daily AI Scraper Update
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs daily at midnight UTC
+  workflow_dispatch: # Allows manual triggering
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.9'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r agent/requirements.txt
+
+      - name: Run scraper
+        run: python agent/scraper.py
+
+      - name: Commit and Push changes
+        run: |
+          git config --global user.name "AI Informer Bot"
+          git config --global user.email "bot@ai_informer.example.com"
+          git add data/certifications.json
+          git commit -m "Auto-update: Daily AI certifications and notices" || echo "No changes to commit"
+          git push
