@@ -1,3 +1,5 @@
+from datetime import datetime
+
 from jinja2 import Environment, FileSystemLoader
 import json
 import os
@@ -28,7 +30,7 @@ def build():
     output = template.render(
         certifications=data['certifications'],
         notices=data['notices'],
-        current_year=2024
+        current_year=datetime.now().year
     )
 
     # Write to dist

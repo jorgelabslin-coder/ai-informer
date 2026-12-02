@@ -7,34 +7,50 @@ on:
       - main
   workflow_dispatch:
 
+# Required by actions/deploy-pages:
+#   pages: write    -> publish to GitHub Pages
+#   id-token: write -> OIDC token for the deployment
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # NOTE: this repository uses the SHA-256 git object format, which is only
+      # supported by actions/checkout >= v6.0.3 (fixed in v7). v4 fails with
+      # "couldn't find remote ref <sha>" on SHA-256 repositories.
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
-          python-version: '3.10'
+          python-version: '3.12'
 
       - name: Install dependencies
         run: |
           python3 -m pip install --upgrade pip
-          pip install jinja2
+          pip install -r agent/requirements.txt jinja2
 
       - name: Build project
         run: |
           python3 build.py
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
       - name: Deploy to GitHub Pages
-        uses: actions/deploy-pages@v4
+        id: deployment
+        uses: actions/deploy-pages@v5
