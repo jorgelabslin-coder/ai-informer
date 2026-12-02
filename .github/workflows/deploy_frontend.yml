@@ -34,13 +34,10 @@ jobs:
           cd web
           npm run build
 
-      - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-deploy-pages@v1
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          python-version: '3.x'
-          # This will deploy the content of web/dist as the site
-          # We need to adjust the path if it's not the root
-          # Since we are in the project root, we'll use the path to the build folder
-          # However, the standard way is to use the subfolder
-          # We will use a simple path for now
-          folder: web/dist
+          path: web/dist
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4
