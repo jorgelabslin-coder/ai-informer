@@ -6,9 +6,11 @@ on:
     - cron: '0 0 * * *' # Runs daily at midnight UTC
   workflow_dispatch: # Allows manual triggering
 
-# Required so the job can push the updated data file back to main.
+# contents: write -> push the updated data file back to main
+# actions: write  -> dispatch the Pages deploy after the update
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: daily-update
@@ -44,3 +46,10 @@ jobs:
           git add data/certifications.json
           git commit -m "Auto-update: Daily AI certifications and notices" || echo "No changes to commit"
           git push
+
+      # Pushes made with GITHUB_TOKEN do not trigger other workflows, so the
+      # deploy workflow has to be dispatched explicitly.
+      - name: Trigger Pages deployment
+        run: gh workflow run deploy_frontend.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
