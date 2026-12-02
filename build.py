@@ -2,11 +2,13 @@ from jinja2 import Environment, FileSystemLoader
 import json
 import os
 import shutil
+import sys
 
 # Configuration
-DATA_FILE = "/images/proyectos/ai_informer/data/certifications.json"
-TEMPLATE_DIR = "/images/proyectos/ai_informer/web/templates"
-DIST_DIR = "/images/proyectos/ai_informer/dist"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_FILE = os.path.join(BASE_DIR, "data/certifications.json")
+TEMPLATE_DIR = os.path.join(BASE_DIR, "web/templates")
+DIST_DIR = os.path.join(BASE_DIR, "dist")
 
 def build():
     # Ensure dist directory exists and is clean
@@ -32,7 +34,7 @@ def build():
     # Write to dist
     with open(os.path.join(DIST_DIR, 'index.html'), 'w') as f:
         f.write(output)
-    
+
     print(f"Build complete! Files written to {DIST_DIR}")
 
 if __name__ == "__main__":
