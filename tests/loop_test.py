@@ -4,7 +4,8 @@ import unittest
 from unittest.mock import MagicMock, patch
 from agent.scraper import AIScraper
 
-TEST_DATA_FILE = "/images/proyectos/ai_informer/data/loop_test_certifications.json"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TEST_DATA_FILE = os.path.join(BASE_DIR, "data", "loop_test_certifications.json")
 
 class TestLoopUpdate(unittest.TestCase):
     def setUp(self):

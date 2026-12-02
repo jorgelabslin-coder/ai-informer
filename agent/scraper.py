@@ -3,9 +3,11 @@ import requests
 from bs4 import BeautifulSoup
 from typing import List, Dict
 from datetime import datetime
+import os
 
 # Configuration
-DATA_FILE = "/images/proyectos/ai_informer/data/certifications.json"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_FILE = os.path.join(BASE_DIR, "data", "certifications.json")
 
 # Target URLs for scraping
 PROVIDERS = {
@@ -204,6 +206,9 @@ class AIScraper:
             if cert['id'] not in existing_ids:
                 data["certifications"].append(cert)
         
+        # Sort certifications by ID to ensure deterministic output
+        data["certifications"].sort(key=lambda x: x['id'])
+
         data["notices"] = new_notices  # Always update notices with the latest batch
 
         with open(DATA_FILE, 'w') as f:

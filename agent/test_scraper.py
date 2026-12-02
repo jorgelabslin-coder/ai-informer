@@ -5,7 +5,8 @@ from unittest.mock import MagicMock, patch
 from agent.scraper import AIScraper
 
 # Patching DATA_FILE to a temporary one for testing to avoid messing with production data
-TEST_DATA_FILE = "/images/proyectos/ai_informer/data/test_certifications.json"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TEST_DATA_FILE = os.path.join(BASE_DIR, "data", "test_certifications.json")
 
 class TestAIScraper(unittest.TestCase):
     def setUp(self):
