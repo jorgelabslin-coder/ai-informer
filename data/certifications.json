@@ -205,19 +205,19 @@
     {
       "title": "New Claude 3.5 Update",
       "content": "Anthropic released new capabilities for Claude 3.5 Sonnet.",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source_url": "https://www.anthropic.com/news"
     },
     {
       "title": "NVIDIA NIM for LLMs",
       "content": "NVIDIA announced NIM to accelerate LLM inference.",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source_url": "https://www.nvidia.com/en-us/training-gpu-cloud/"
     },
     {
       "title": "Google Cloud Skills Boost Update",
       "content": "New paths for Generative AI and Vertex AI are now live.",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source_url": "https://www.cloudskillsboost.google/paths"
     }
   ]
